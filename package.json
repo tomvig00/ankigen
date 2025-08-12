@@ -1,0 +1,15 @@
+{
+  "name": "ankigen-webextension-template",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Template Firefox WebExtension (MV3) with popup, background, content script, options page, and web-ext tooling.",
+  "scripts": {
+    "dev": "web-ext run --source-dir extension",
+    "build": "web-ext build --source-dir extension",
+    "lint": "web-ext lint --source-dir extension"
+  },
+  "devDependencies": {
+    "web-ext": "^7.11.0"
+  }
+}
+
